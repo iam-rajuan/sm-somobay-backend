@@ -4,9 +4,9 @@
   "description": "S.M. Khudra Sanchay O Rindan Samabay Samity Limited - REST API Server",
   "main": "dist/server.js",
   "scripts": {
-    "dev": "node initiate && tsx watch src/server.ts",
-    "build": "node initiate && tsc",
-    "start": "node initiate && node dist/server.js",
+    "dev": "node initiate && node initiate && tsx watch src/server.ts",
+    "build": "node initiate && node initiate && tsc",
+    "start": "node initiate && node initiate && node dist/server.js",
     "lint": "tsc --noEmit"
   },
   "dependencies": {
